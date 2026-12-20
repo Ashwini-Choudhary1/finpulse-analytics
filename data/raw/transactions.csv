@@ -1,0 +1,8 @@
+txn_id,account_id,txn_date,amount,currency,txn_type,status,merchant
+TXN-001,ACC-101,2026-12-01,1250.5,EUR,credit,completed,Stripe
+TXN-002,ACC-101,2026-12-01,320.0,eur,debit,completed,AWS
+TXN-002,ACC-101,2026-12-01,320.0,eur,debit,completed,AWS
+TXN-003,ACC-102,2026-12-02,890.0,EUR,credit,pending,Shopify
+TXN-004,ACC-103,2026-12-02,,USD,debit,failed,Snowflake
+TXN-005,ACC-103,2026-12-03,4500.0,USD,credit,completed,Enterprise Client
+TXN-006,ACC-104,2026-12-03,150.75,EUR,debit,completed,Datadog
