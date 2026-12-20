@@ -1,0 +1,5 @@
+account_id,customer_name,account_type,country,created_at
+ACC-101,Acme Corp,checking,FR,2024-01-15
+ACC-102,Nova Retail,savings,DE,2024-03-10
+ACC-103,Zenith AI,checking,US,2024-06-01
+ACC-104,Pulse Health,credit,FR,2025-01-20
