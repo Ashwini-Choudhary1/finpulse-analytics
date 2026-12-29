@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Raw financial CSV tables ingested into DuckDB by Python"
+    tables:
+      - name: accounts
+        description: "Customer account master data"
+      - name: transactions
+        description: "Raw financial transactions (contains duplicates, nulls, mixed casing)"
